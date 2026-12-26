@@ -10,23 +10,25 @@ The Community plugin provides **InkLex Free**. Free can be used without purchasi
 - Word cards and word books
 - Markdown vocabulary highlighting
 - Hover review of word cards
-- Basic AI-assisted definitions and card filling
+- AI-assisted definitions, early previews of meanings on supported services, and card filling
 - Patterns, collocations, and ordinary contexts
 - Mastery tracking
 - Word and sentence pronunciation
 - Optional automatic pronunciation when lookup results or hover cards open
 - User-configured online dictionary results and lookup-source ordering
 - A configurable InkLex vocabulary folder location inside your Vault
-- CSV and Markdown vocabulary import
+- CSV and Markdown table import, plus CSV export of all words, one word book, or selected cards
 - Complete InkLex vocabulary and learning-data backup, import, export, and confirmed restore
 
 AI-assisted features require you to configure an AI service. Available pronunciation depends on your device and pronunciation settings.
 
 ## InkLex Pro and payments
 
-InkLex Pro is an **optional paid upgrade**, provided separately from the Community Free edition. It adds advanced lexical analysis, AI word formation, structured study, practice and review, Markdown article practice, source-backed context learning, customized reading, and desktop local MDX/MDD dictionary support.
+InkLex Pro is an **optional paid upgrade**, provided separately from the Community Free edition. It adds advanced lexical analysis, AI word formation, structured study, practice and review, Markdown article practice, source-backed context learning, customized reading, and desktop import of your own MDX/MDD dictionaries. Dictionary files are not included.
 
 InkLex Free can be used without purchasing InkLex Pro. Some third-party AI services you configure may separately require their own account or payment.
+
+To switch to Pro, let your Vault finish syncing, back up your vocabulary, and disable Free. Keep its settings and vocabulary folder in place when you first enable Pro. Check that Pro uses the same vocabulary folder, especially if you configured Pro before. You do not need to reimport your cards. The two plugins update separately.
 
 ## Source code
 
@@ -55,7 +57,7 @@ External support links open their destination when you choose to follow them.
 
 The InkLex vocabulary folder location can be changed to another ordinary folder inside the current Vault. Move the existing folder yourself, then select its new location in Settings; this setting does not move or merge existing files.
 
-InkLex Free does not provide local MDX/MDD dictionary access. When you explicitly choose a CSV or Markdown import file, InkLex reads that selected file to import vocabulary. The selected file may be outside your Vault.
+InkLex Free does not provide local MDX/MDD dictionary access. When you explicitly choose a CSV or Markdown import file, InkLex reads that selected file to import vocabulary. The selected file may be outside your Vault. CSV export uses the save or share destination you choose. Personal notes are excluded unless you select them. Use a full backup to preserve attachments and learning history.
 
 On desktop, automatic backups write InkLex vocabulary and learning data to the operating system's application-data directory outside the Vault. Mobile backups use device-local storage. These backups do not sync with the Vault. The system may clear mobile backups, so export important copies.
 
